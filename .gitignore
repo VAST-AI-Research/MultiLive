@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.DS_Store
+.env
+
+# Training & inference outputs
+outputs/
+wandb/
+*.mp4
+*.gif
+
+# Model weights & credentials
+release_checkpoints/
+checkpoints/
+*.safetensors
+*.safetensors.tmp
+*.distcp
+*.ckpt
+*.pth
+*.pt
+credentials/
+wandb_api.txt

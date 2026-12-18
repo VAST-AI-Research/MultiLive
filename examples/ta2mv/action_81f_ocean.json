@@ -1,0 +1,23 @@
+[
+  "move_left forward look_left_slow",
+  "move_left forward look_left_slow look_up_slow",
+  "move_left forward look_left",
+  "move_left forward look_left",
+  "move_left forward look_left_slow",
+  "move_left forward look_left look_up_slow",
+  "move_left forward look_left look_up_slow",
+  "move_left forward look_left_slow look_up_slow",
+  "move_left forward look_left_slow look_up_slow",
+  "move_left forward look_left_slow look_up_slow",
+  "move_left forward look_left_slow",
+  "move_left forward look_left_slow",
+  "move_left forward look_left_slow",
+  "forward look_left look_up_slow",
+  "forward look_left_slow",
+  "forward",
+  "forward",
+  "forward look_left",
+  "move_left forward look_left_slow",
+  "move_left forward look_left_slow",
+  "move_left forward look_left_slow"
+]

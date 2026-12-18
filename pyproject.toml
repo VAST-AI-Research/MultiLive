@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multilive"
+version = "0.1.0"
+description = "MultiLive: On-Policy Distillation of Video and Multi-View Priors for Multi-View Video Generation"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.8.0",
+    "diffusers==0.35.1",
+    "transformers==4.49.0",
+    "huggingface_hub",
+    "accelerate",
+    "safetensors",
+    "einops",
+    "scipy",
+    "attrs",
+    "omegaconf",
+    "hydra-core",
+    "imageio",
+    "imageio-ffmpeg",
+    "av",
+    "pillow",
+    "requests",
+    "ftfy",
+    "sentencepiece",
+    "loguru",
+    "tqdm",
+    "pyyaml",
+    "numpy<2.0.0",
+]
+
+[project.optional-dependencies]
+train = [
+    "torchvision",
+    "pandas",
+    "psutil",
+    "wandb[media]",
+    "nvidia-ml-py",
+]
+dev = [
+    "pytest",
+    "ruff",
+    "torchvision",
+    "pandas",
+    "psutil",
+    "wandb[media]",
+    "nvidia-ml-py",
+]
+
+[tool.setuptools.packages.find]
+include = ["multilive*"]
+
+[tool.ruff]
+line-length = 120
