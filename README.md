@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <a href="https://arxiv.org/pdf/2612.33958">arXiv</a> ·
   <a href="https://vast-eden.ai/?p=multilive">Project Page</a> ·
   <a href="https://huggingface.co/ToRealU/MultiLive">HuggingFace Checkpoints</a>
 </p>
@@ -227,6 +228,7 @@ This codebase builds upon [NVIDIA FastGen](https://github.com/NVlabs/FastGen) (A
 @article{niu2026multilive,
   title   = {MultiLive: On-Policy Distillation of Video and Multi-View Priors for Multi-View Video Generation},
   author  = {Niu, Yifan and Sun, Yang-Tian and Feng, Haoran and Sheng, Lu and Cao, Yan-Pei and Huang, Zehuan},
+  journal = {arXiv preprint arXiv:2612.33958},
   year    = {2026}
 }
 ```
